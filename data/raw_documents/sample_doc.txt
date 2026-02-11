@@ -1,0 +1,11 @@
+Sample Document
+
+This is a sample document used for testing the RAG system.
+
+The purpose of this document is to verify:
+- Document ingestion
+- Chunking
+- Retrieval accuracy
+
+If the system retrieves this content correctly,
+it means the pipeline is working as expected.

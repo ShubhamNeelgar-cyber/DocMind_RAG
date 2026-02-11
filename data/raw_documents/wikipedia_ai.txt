@@ -1,0 +1,15 @@
+Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science.
+It focuses on building systems capable of performing tasks that normally require human intelligence.
+
+Common applications of AI include:
+- Speech recognition
+- Image processing
+- Natural language processing
+- Recommendation systems
+
+Machine Learning is a subset of AI.
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers.
+
+AI systems can be rule-based or data-driven.
